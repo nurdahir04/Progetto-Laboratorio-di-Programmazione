@@ -1,0 +1,18 @@
+//
+// Created by ACER on 08/12/2025.
+//
+
+#ifndef OBSERVER_H
+#define OBSERVER_H
+
+
+
+class Observer {
+ virtual void update()=0;
+ virtual ~Observer() = default;
+
+};
+
+
+
+#endif //OBSERVER_H
