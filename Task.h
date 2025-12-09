@@ -39,6 +39,10 @@ public:
     void set_task_dead_line(const std::string &task_dead_line) {
         TaskDeadLine = task_dead_line;
     }
+
+    void setStatus(bool status) {
+        isCompleted = status;
+    }
 };
 
 
