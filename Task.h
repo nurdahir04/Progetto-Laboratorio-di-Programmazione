@@ -13,7 +13,7 @@ private:
     bool isCompleted=false;
     std::string TaskDeadLine;
 public:
-    explicit Task(std::string& ID,std::string& date):TaskName(ID),TaskDeadLine(date){}
+    explicit Task(const std::string& ID, const std::string& date):TaskName(ID),TaskDeadLine(date){}
 
      const std::string & task_name() const {
         return TaskName;
@@ -27,8 +27,9 @@ public:
         return isCompleted;
     }
 
-    void set_is_completed(bool is_completed) {
-        isCompleted = is_completed;
+    void set_is_completed() {
+        isCompleted =true
+        ;
     }
 
      const std::string & task_dead_line() const {

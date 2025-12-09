@@ -14,17 +14,20 @@
 
 class ToDoList {
 private:
-    std::string ListName;
+     std::string ListName;
     std::vector<Task> TaskList;
-    std::list<Observer> Observers;
+    std::list<Observer*> Observers;
 public:
-explicit ToDoList(std::string& ListID):ListName(ListID){}
+explicit ToDoList(const std::string& ListID):ListName(ListID){}
+
+
     void notify();
     void registerObs(Observer* newObs);
     void detachObs(Observer* OBS);
-    void setListName(std::string& newName);
+    const std::string& getListName() const ;
+    void setListName(const std::string& newName);
     const std::vector<Task>& getTasks() const;
-    void addTask(std::string& name, std::string& date);
+    void addTask(const Task& newTask);
     void completeTask(size_t ID);
     void deleteTask(size_t ID);
 

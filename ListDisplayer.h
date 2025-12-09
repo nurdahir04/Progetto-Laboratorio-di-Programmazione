@@ -16,7 +16,7 @@ public:
     explicit ListDisplayer(ToDoList& MyList_tr): MyList(MyList_tr) {
         MyList.registerObs(this);
     }
-    void display();
+    void display(const std::vector<Task>& tasks) const;
     void update() override;
 
 };
