@@ -7,7 +7,7 @@
 #include <iostream>
 
 void ListDisplayer::display(const std::vector<Task>& tasks) const {
-    std::cout<<"\n The new list is: "<< MyList.getListName() <<"\n" <<std::endl;
+    std::cout<<"\n The new list is: \n"<< MyList.getListName() <<"\n" <<std::endl;
     for (const auto& it:tasks) {
         std::cout<<"Task name : "<< it.task_name() << ", Deadline: "<< it.task_dead_line() << ", Completed: "<< (it.is_completed() ? "[V]" : "[X]")<<std::endl;
     }

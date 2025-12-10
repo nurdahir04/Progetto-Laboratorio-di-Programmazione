@@ -4,7 +4,6 @@
 
 #include "ToDoListTest.h"
 #include "gtest/gtest.h"
-#include "ToDoListTest.h"
 #include <iostream>
 
 
@@ -146,6 +145,19 @@ TEST_F(ToDoListTest, CompleteTaskChangesStateAndNotifies) {
     ASSERT_TRUE(list->getTasks().empty());
     ASSERT_EQ(mockObserver->update_count, 2);
 }
+
+// Test su rinominare task e notifica observer
+TEST_F(ToDoListTest, RenameTaskUpdatesNameAndNotifies) {
+    Task t1("Vecchio Nome", "09/12/2025");
+    list->addTask(t1);
+    list->renameTask(0, "Nuovo Nome");
+    ASSERT_EQ(list->getTasks()[0].task_name(), "Nuovo Nome");
+    ASSERT_EQ(mockObserver->update_count, 2);
+}
+
+
+
+
 // Main per eseguire tutti i test
 int main(int argc, char **argv) {
     ::testing::InitGoogleTest(&argc, argv);

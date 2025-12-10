@@ -31,6 +31,7 @@ const std::vector<Task> & ToDoList::getTasks() const {
 }
 
 void ToDoList::addTask(const Task &newTask) {
+    std::cout <<" Adding new task:... " << std::endl;
     TaskList.push_back(newTask);
     notify();
 }
@@ -45,11 +46,16 @@ void ToDoList::deleteTask(size_t ID) {
     std::cout<<" Task ["<<ID<<"] has been deleted "<<std::endl;
 }
 
+
 void ToDoList::completeTask(size_t ID) {
     TaskList[ID].set_is_completed();
     notify();
     std::cout<<" Task ["<<ID<<"] has been completed "<<std::endl;
 }
 
-
+void ToDoList::renameTask(size_t ID, const std::string &newName) {
+    TaskList[ID].set_task_name(newName);
+    notify();
+    std::cout<<" Task ["<<ID<<"] has been renamed to : [ "<< newName <<" ] "<<std::endl;
+}
 

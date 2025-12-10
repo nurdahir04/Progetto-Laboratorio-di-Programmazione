@@ -30,6 +30,7 @@ explicit ToDoList(const std::string& ListID):ListName(ListID){}
     void addTask(const Task& newTask);
     void completeTask(size_t ID);
     void deleteTask(size_t ID);
+    void renameTask(size_t ID, const std::string& newName);
 
 
 
