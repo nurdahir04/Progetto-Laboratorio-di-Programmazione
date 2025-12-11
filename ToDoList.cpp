@@ -59,3 +59,12 @@ void ToDoList::renameTask(size_t ID, const std::string &newName) {
     std::cout<<" Task ["<<ID<<"] has been renamed to : [ "<< newName <<" ] "<<std::endl;
 }
 
+void ToDoList::filterTasksByDate(const std::string &date) const {
+    std::cout<<" Tasks with deadline : [ "<< date<<" ] " << std::endl;
+    for(const auto& it: TaskList){
+        if(it.task_dead_line()==date){
+            std::cout<<" Task name : "<< it.task_name() << ", Deadline: "<< it.task_dead_line() << ", Completed: "<< (it.is_completed() ? "[V]" : "[X]")<<std::endl;
+        }
+    }
+}
+

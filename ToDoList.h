@@ -31,6 +31,7 @@ explicit ToDoList(const std::string& ListID):ListName(ListID){}
     void completeTask(size_t ID);
     void deleteTask(size_t ID);
     void renameTask(size_t ID, const std::string& newName);
+    void filterTasksByDate(const std::string& date) const;
 
 
 
