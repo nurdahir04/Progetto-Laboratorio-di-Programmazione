@@ -17,10 +17,13 @@ int main()
     const Task task4 ("Compra lampadine per camera da letto", "09/12/2025");
     MyList.addTask(task4);
 
+    MyList.showAllTasks();
     MyList.filterTasksByDate("09/12/2025");
     MyList.deleteTask(3);
     MyList.completeTask(1);
     MyList.renameTask(2, "Esame di Basi di Dati : Appello di Gennaio");
+    MyList.showAllTasks();
+
 
     return 0;
 }

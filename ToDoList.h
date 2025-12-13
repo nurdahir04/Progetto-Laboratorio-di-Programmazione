@@ -21,7 +21,7 @@ public:
 explicit ToDoList(const std::string& ListID):ListName(ListID){}
 
 
-    void notify();
+    void notify() const;
     void registerObs(Observer* newObs);
     void detachObs(Observer* OBS);
     const std::string& getListName() const ;
@@ -32,6 +32,7 @@ explicit ToDoList(const std::string& ListID):ListName(ListID){}
     void deleteTask(size_t ID);
     void renameTask(size_t ID, const std::string& newName);
     void filterTasksByDate(const std::string& date) const;
+    void showAllTasks() const;
 
 
 

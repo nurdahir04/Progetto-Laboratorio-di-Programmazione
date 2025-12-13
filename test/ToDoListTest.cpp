@@ -154,8 +154,7 @@ TEST_F(ToDoListTest, RenameTaskUpdatesNameAndNotifies) {
     ASSERT_EQ(list->getTasks()[0].task_name(), "Nuovo Nome");
     ASSERT_EQ(mockObserver->update_count, 2);
 }
-
-
+//------------------------------------------------------------------------
 
 
 // Main per eseguire tutti i test

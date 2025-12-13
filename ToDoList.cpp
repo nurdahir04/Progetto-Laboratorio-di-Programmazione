@@ -6,7 +6,7 @@
 
 #include <iostream>
 
-void ToDoList::notify() {
+void ToDoList::notify() const {
     for(auto& it: Observers)
         it->update();
 }
@@ -66,5 +66,14 @@ void ToDoList::filterTasksByDate(const std::string &date) const {
             std::cout<<" Task name : "<< it.task_name() << ", Deadline: "<< it.task_dead_line() << ", Completed: "<< (it.is_completed() ? "[V]" : "[X]")<<std::endl;
         }
     }
+    std::cout<<"-------------------------------------"<<std::endl;
+}
+
+void ToDoList::showAllTasks() const {
+    std::cout<<"The tasks in current | "<< ListName << " | are: " << std::endl;
+    for (const auto& it: TaskList) {
+        std::cout<<"Task name : "<< it.task_name() << ", Deadline: "<< it.task_dead_line() << ", Completed: "<< (it.is_completed() ? "[V]" : "[X]")<<std::endl;
+    }
+    std::cout<<"-------------------------------------"<<std::endl;
 }
 
