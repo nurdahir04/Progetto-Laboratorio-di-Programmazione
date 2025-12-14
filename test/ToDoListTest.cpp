@@ -127,15 +127,14 @@ TEST_F(ToDoListTest, CompleteTaskChangesStateAndNotifies) {
     Task t1("Task Stato", "09/12/2025");
     list->addTask(t1);
 
-    list->completeTask(1);
+    list->completeTask(0); //NOTA: ricrodarsi che l'ID della prima task è 0 , perché i vettori hanno come primo indice 0
 
 
     ASSERT_EQ(mockObserver->update_count, 2);
 
 
-    ASSERT_TRUE(list->getTasks()[0].is_completed()); //NOTA: ci aspettiiamo insuccesso test
+    ASSERT_TRUE(list->getTasks()[0].is_completed());
 }
-
 // Test su cancellazione task e corretta notifica observer
  TEST_F(ToDoListTest, DeleteTaskRemovesTaskAndNotifies) {
     Task t1("Task Da Cancellare", "09/12/2025");
