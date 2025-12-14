@@ -14,7 +14,7 @@ void ListDisplayer::display(const std::vector<Task>& tasks) const {
     std::cout<<"-------------------------------------"<<std::endl;
 }
 
-void ListDisplayer::update() {
+void  ListDisplayer::update() {
     const std::vector<Task>& tasks=MyList.getTasks();
     display(tasks);
 

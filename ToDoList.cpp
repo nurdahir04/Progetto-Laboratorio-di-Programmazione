@@ -36,7 +36,7 @@ void ToDoList::addTask(const Task &newTask) {
     notify();
 }
 
-void ToDoList::deleteTask(size_t ID) {
+void ToDoList::deleteTask( size_t ID) {
     if(ID>=TaskList.size()){
         std::cerr<<" Task ID is not in the list "<<std::endl;
     return;

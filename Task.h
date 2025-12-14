@@ -27,7 +27,7 @@ public:
         return isCompleted;
     }
 
-    void set_is_completed() {
+    void  set_is_completed() {
         isCompleted =true
         ;
     }

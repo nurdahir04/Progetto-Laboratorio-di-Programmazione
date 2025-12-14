@@ -5,7 +5,7 @@
 
 int main()
 {
-    std::cout <<"Creating a new ToDoList:... " << std::endl;
+    std::cout <<"Creating a new ToDoList:... " << std::endl ;
     ToDoList MyList("List1");
     ListDisplayer ListMonitrer(MyList);
     const Task task1 ("Porta il cane fuori", "09/12/2025");

@@ -18,7 +18,7 @@ private:
     std::vector<Task> TaskList;
     std::list<Observer*> Observers;
 public:
-explicit ToDoList(const std::string& ListID):ListName(ListID){}
+explicit ToDoList( const std::string& ListID):ListName(ListID){}
 
 
     void notify() const;

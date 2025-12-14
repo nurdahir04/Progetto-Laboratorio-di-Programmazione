@@ -127,7 +127,7 @@ TEST_F(ToDoListTest, CompleteTaskChangesStateAndNotifies) {
     Task t1("Task Stato", "09/12/2025");
     list->addTask(t1);
 
-    list->completeTask(0); //NOTA: ricrodarsi che l'ID della prima task è 0 , perché i vettori hanno come primo indice 0
+    list->completeTask(0);//NOTA: ricrodarsi che l'ID della prima task è 0 , perché i vettori hanno come primo indice 0
 
 
     ASSERT_EQ(mockObserver->update_count, 2);
