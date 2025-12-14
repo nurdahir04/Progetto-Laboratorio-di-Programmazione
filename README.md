@@ -1,0 +1,1 @@
+ELaborato di laboratorio di programmazione fatto sul progetto ToDoList. L'elaborato permette di fare cose semplici , come aggiungere,rimuovere o mostrare le task di un ToDoList, ma ha anche metodi per rinominare, filtrare per data e completre le task della lista-
